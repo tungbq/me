@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-08",
+  "generatedAt": "2026-11-15",
   "profile": {
     "login": "tungbq",
     "name": "Tung Leo",
     "avatarUrl": "https://avatars.githubusercontent.com/u/85242618?v=4",
-    "followers": 280,
+    "followers": 278,
     "publicRepos": 251,
-    "totalStars": 2359
+    "totalStars": 2358
   },
   "repos": {
     "AWSHub": {
@@ -169,7 +169,7 @@
     "devops-basics": {
       "name": "devops-basics",
       "description": "🚀 Practical and document place for DevOps toolchain",
-      "stars": 1875,
+      "stars": 1874,
       "forks": 214,
       "language": "Shell",
       "topics": [
@@ -195,7 +195,7 @@
         "terraform"
       ],
       "htmlUrl": "https://github.com/tungbq/devops-basics",
-      "pushedAt": "2026-09-13T05:21:08Z",
+      "pushedAt": "2026-11-12T05:03:21Z",
       "archived": false,
       "contributors": 42
     },
@@ -266,7 +266,7 @@
       "name": "devops-toolkit",
       "description": "🐳 Security-first container image for an all-in-one DevOps environment with popular tools like Ansible, Terraform, kubectl, Helm, AWS CLI, Azure CLI, Git, Python, and more. Pull it and work on your tasks.",
       "stars": 60,
-      "forks": 20,
+      "forks": 19,
       "language": "Python",
       "topics": [
         "ansible",
@@ -286,7 +286,7 @@
         "terraform"
       ],
       "htmlUrl": "https://github.com/tungbq/devops-toolkit",
-      "pushedAt": "2026-10-26T19:14:41Z",
+      "pushedAt": "2026-11-09T19:13:10Z",
       "archived": false,
       "contributors": 9
     },

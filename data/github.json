@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-15",
+  "generatedAt": "2026-11-22",
   "profile": {
     "login": "tungbq",
     "name": "Tung Leo",
     "avatarUrl": "https://avatars.githubusercontent.com/u/85242618?v=4",
     "followers": 278,
     "publicRepos": 251,
-    "totalStars": 2358
+    "totalStars": 2356
   },
   "repos": {
     "AWSHub": {
@@ -169,7 +169,7 @@
     "devops-basics": {
       "name": "devops-basics",
       "description": "🚀 Practical and document place for DevOps toolchain",
-      "stars": 1874,
+      "stars": 1872,
       "forks": 214,
       "language": "Shell",
       "topics": [

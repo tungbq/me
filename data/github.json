@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-22",
+  "generatedAt": "2026-11-29",
   "profile": {
     "login": "tungbq",
     "name": "Tung Leo",
     "avatarUrl": "https://avatars.githubusercontent.com/u/85242618?v=4",
     "followers": 278,
     "publicRepos": 251,
-    "totalStars": 2356
+    "totalStars": 2358
   },
   "repos": {
     "AWSHub": {
@@ -169,8 +169,8 @@
     "devops-basics": {
       "name": "devops-basics",
       "description": "🚀 Practical and document place for DevOps toolchain",
-      "stars": 1872,
-      "forks": 214,
+      "stars": 1874,
+      "forks": 215,
       "language": "Shell",
       "topics": [
         "ansible",
@@ -286,7 +286,7 @@
         "terraform"
       ],
       "htmlUrl": "https://github.com/tungbq/devops-toolkit",
-      "pushedAt": "2026-11-09T19:13:10Z",
+      "pushedAt": "2026-11-23T19:13:25Z",
       "archived": false,
       "contributors": 9
     },

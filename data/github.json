@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29",
+  "generatedAt": "2026-12-06",
   "profile": {
     "login": "tungbq",
     "name": "Tung Leo",
     "avatarUrl": "https://avatars.githubusercontent.com/u/85242618?v=4",
-    "followers": 278,
+    "followers": 280,
     "publicRepos": 251,
-    "totalStars": 2358
+    "totalStars": 2359
   },
   "repos": {
     "AWSHub": {
@@ -169,7 +169,7 @@
     "devops-basics": {
       "name": "devops-basics",
       "description": "🚀 Practical and document place for DevOps toolchain",
-      "stars": 1874,
+      "stars": 1875,
       "forks": 215,
       "language": "Shell",
       "topics": [
@@ -241,8 +241,8 @@
     "devops-project": {
       "name": "devops-project",
       "description": "Collection of DevOps projects to level up your DevOps skills",
-      "stars": 103,
-      "forks": 51,
+      "stars": 104,
+      "forks": 50,
       "language": "HCL",
       "topics": [
         "aws",
@@ -309,7 +309,7 @@
     "repos": {
       "name": "repos",
       "description": "🚀 My repositories landscape",
-      "stars": 51,
+      "stars": 50,
       "forks": 4,
       "language": "Shell",
       "topics": [

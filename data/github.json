@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-20",
   "profile": {
     "login": "tungbq",
     "name": "Tung Leo",
     "avatarUrl": "https://avatars.githubusercontent.com/u/85242618?v=4",
-    "followers": 280,
+    "followers": 279,
     "publicRepos": 251,
-    "totalStars": 2359
+    "totalStars": 2362
   },
   "repos": {
     "AWSHub": {
@@ -169,7 +169,7 @@
     "devops-basics": {
       "name": "devops-basics",
       "description": "🚀 Practical and document place for DevOps toolchain",
-      "stars": 1875,
+      "stars": 1877,
       "forks": 215,
       "language": "Shell",
       "topics": [
@@ -265,7 +265,7 @@
     "devops-toolkit": {
       "name": "devops-toolkit",
       "description": "🐳 Security-first container image for an all-in-one DevOps environment with popular tools like Ansible, Terraform, kubectl, Helm, AWS CLI, Azure CLI, Git, Python, and more. Pull it and work on your tasks.",
-      "stars": 60,
+      "stars": 61,
       "forks": 19,
       "language": "Python",
       "topics": [

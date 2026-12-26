@@ -7,7 +7,7 @@
 
 ## What Happened
 
-Shipped a 4-phase portfolio expansion plan: 2 new verified curated repos (LocalEnv, aws-codepipeline-demo), a DevOps Hub section sourced from thedevopshub.org, and a new 66-topic tag-cloud filter dimension for the project grid. Full CI/CD pipeline: 16/16 tests pass, zero TypeScript errors, code review clean (10/10, zero critical/high/medium findings), PR #7 open.
+Shipped a 4-phase portfolio expansion plan: 2 new verified curated repos (LocalEnv, aws-codepipeline-demo), a DevOps Hub section sourced from the DevOps Hub site, and a new 66-topic tag-cloud filter dimension for the project grid. Full CI/CD pipeline: 16/16 tests pass, zero TypeScript errors, code review clean (10/10, zero critical/high/medium findings), PR #7 open.
 
 However, **three separate hallucinations or verification failures from subagents nearly shipped**:
 

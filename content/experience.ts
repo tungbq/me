@@ -7,14 +7,14 @@ export const experience = {
   role: "Senior DevOps & Cloud Engineer",
   highlights: [
     {
-      title: "Kubernetes on Azure",
-      description:
-        "Provisioned and ran AKS clusters, with Azure DevOps pipelines that build, test and release microservices through development, staging and production.",
-    },
-    {
       title: "Cloud migration to Azure",
       description:
         "Moved web applications, APIs and databases off on-premises servers with Terraform, App Service, Static Web Apps, Azure SQL and Front Door, plus the DNS and traffic routing that lets each app switch over on its own.",
+    },
+    {
+      title: "Kubernetes on Azure",
+      description:
+        "Provisioned and ran AKS clusters, with Azure DevOps pipelines that build, test and release microservices through development, staging and production.",
     },
     {
       title: "Shared release pipelines",

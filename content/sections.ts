@@ -15,7 +15,7 @@ export const sections = {
   stack: {
     heading: "Tech Stack",
     intro:
-      "The tools I reach for day to day. Counts show how many of the projects below use each one.",
+      "Tools I use at work and in my open source projects. A number shows how many of the projects below use it.",
   },
   languages: {
     heading: "Top languages across curated projects",

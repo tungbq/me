@@ -10,7 +10,7 @@ export function PersonJsonLd() {
     alternateName: siteConfig.name,
     url: siteConfig.url,
     description: siteConfig.description,
-    jobTitle: "DevOps Engineer",
+    jobTitle: "Senior DevOps & Cloud Engineer",
     email: siteConfig.email,
     address: {
       "@type": "PostalAddress",

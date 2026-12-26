@@ -42,7 +42,11 @@ export const techStack: TechStackGroup[] = [
     ],
   },
   {
-    label: "Observability",
-    items: [{ name: "Monitoring & Alerting", tagMatch: ["monitoring"] }],
+    label: "Observability & Performance",
+    items: [
+      { name: "Monitoring & Alerting", tagMatch: ["monitoring"] },
+      { name: "Dynatrace", tagMatch: [] },
+      { name: "k6", tagMatch: [] },
+    ],
   },
 ];

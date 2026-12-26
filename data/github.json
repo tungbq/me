@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-26",
   "profile": {
     "login": "tungbq",
     "name": "Tung Leo",
     "avatarUrl": "https://avatars.githubusercontent.com/u/85242618?v=4",
-    "followers": 279,
-    "publicRepos": 251,
-    "totalStars": 2362
+    "followers": 280,
+    "publicRepos": 252,
+    "totalStars": 2365
   },
   "repos": {
     "AWSHub": {
       "name": "AWSHub",
       "description": "📚 Collection of AWS Services documentation and learning resources ☁️",
-      "stars": 87,
-      "forks": 20,
+      "stars": 88,
+      "forks": 21,
       "language": "Shell",
       "topics": [
         "aws",
@@ -126,7 +126,7 @@
       "htmlUrl": "https://github.com/tungbq/aws-lab-with-terraform",
       "pushedAt": "2026-03-05T04:15:48Z",
       "archived": false,
-      "contributors": 15
+      "contributors": 16
     },
     "challenges": {
       "name": "challenges",
@@ -162,15 +162,15 @@
         "note"
       ],
       "htmlUrl": "https://github.com/tungbq/cmd",
-      "pushedAt": "2026-08-20T07:14:13Z",
+      "pushedAt": "2026-12-26T07:45:18Z",
       "archived": false,
       "contributors": 1
     },
     "devops-basics": {
       "name": "devops-basics",
       "description": "🚀 Practical and document place for DevOps toolchain",
-      "stars": 1877,
-      "forks": 215,
+      "stars": 1879,
+      "forks": 216,
       "language": "Shell",
       "topics": [
         "ansible",
@@ -195,7 +195,7 @@
         "terraform"
       ],
       "htmlUrl": "https://github.com/tungbq/devops-basics",
-      "pushedAt": "2026-11-12T05:03:21Z",
+      "pushedAt": "2026-12-26T09:26:09Z",
       "archived": false,
       "contributors": 42
     },
@@ -286,7 +286,7 @@
         "terraform"
       ],
       "htmlUrl": "https://github.com/tungbq/devops-toolkit",
-      "pushedAt": "2026-11-23T19:13:25Z",
+      "pushedAt": "2026-12-26T02:44:43Z",
       "archived": false,
       "contributors": 9
     },

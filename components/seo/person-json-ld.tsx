@@ -20,7 +20,6 @@ export function PersonJsonLd() {
       siteConfig.socials.github,
       siteConfig.socials.linkedin,
       siteConfig.socials.x,
-      siteConfig.socials.website,
     ],
   };
 

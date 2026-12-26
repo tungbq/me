@@ -29,7 +29,7 @@ export function TechStackSection() {
                     <Badge>
                       {item.name}
                       {count > 0 ? (
-                        <span className="text-muted"> · {count} project{count === 1 ? "" : "s"}</span>
+                        <span className="ml-1 text-muted"> · {count} project{count === 1 ? "" : "s"}</span>
                       ) : null}
                     </Badge>
                   </li>

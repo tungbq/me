@@ -1,5 +1,4 @@
 import { HeroSection } from "@/components/sections/hero-section";
-import { AppsSection } from "@/components/sections/apps-section";
 import { AboutSection } from "@/components/sections/about-section";
 import { ContactSection } from "@/components/sections/contact-section";
 import { DevopsHubSection } from "@/components/sections/devops-hub-section";
@@ -37,9 +36,6 @@ export default function Home() {
       </RevealOnScroll>
       <RevealOnScroll>
         <DevopsHubSection />
-      </RevealOnScroll>
-      <RevealOnScroll>
-        <AppsSection />
       </RevealOnScroll>
       <RevealOnScroll>
         <TechStackSection />

@@ -39,6 +39,7 @@ export const techStack: TechStackGroup[] = [
     items: [
       { name: "GitHub Actions", tagMatch: ["github-actions"] },
       { name: "Azure DevOps Pipelines", tagMatch: ["azure-pipelines"] },
+      { name: "Jenkins", tagMatch: [] },
     ],
   },
   {

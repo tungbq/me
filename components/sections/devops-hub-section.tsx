@@ -37,7 +37,7 @@ export function DevopsHubSection() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1 rounded-md border border-accent-2/40 px-4 py-2 text-sm font-medium text-accent-2 transition-all duration-200 hover:-translate-y-0.5 hover:bg-accent-2 hover:text-background hover:shadow-lg hover:shadow-accent-2/30"
           >
-            Visit the hub
+            View on GitHub
             <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
             <span className="sr-only"> (opens in new tab)</span>
           </a>
@@ -57,29 +57,9 @@ export function DevopsHubSection() {
           ))}
         </dl>
         <p className="mt-2 text-xs text-muted">
-          Across the projects curated on this page, refreshed daily from GitHub.
+          Across the projects curated on this page, refreshed weekly from GitHub.
         </p>
 
-        <div className="mt-6 flex flex-wrap gap-3">
-          <a
-            href={devopsHub.links.projects}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="rounded-md bg-accent px-4 py-2 text-sm font-medium text-background transition-all duration-200 hover:-translate-y-0.5 hover:bg-accent-2 hover:shadow-lg hover:shadow-accent-2/30"
-          >
-            Explore Projects
-            <span className="sr-only"> (opens in new tab)</span>
-          </a>
-          <a
-            href={devopsHub.links.learningPaths}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="rounded-md border border-border px-4 py-2 text-sm font-medium text-foreground transition-all duration-200 hover:-translate-y-0.5 hover:bg-background hover:shadow-md"
-          >
-            Learning Paths
-            <span className="sr-only"> (opens in new tab)</span>
-          </a>
-        </div>
       </div>
     </section>
   );

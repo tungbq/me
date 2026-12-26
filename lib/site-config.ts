@@ -29,6 +29,5 @@ export const siteConfig = {
     github: "https://github.com/tungbq",
     linkedin: "https://www.linkedin.com/in/tungbq/",
     x: "https://twitter.com/tunggbui",
-    website: "https://thedevopshub.org",
   },
 } as const;

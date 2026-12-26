@@ -7,7 +7,6 @@ import { DevopsHubSection } from "@/components/sections/devops-hub-section";
 import { TechStackSection } from "@/components/sections/tech-stack-section";
 import { GithubStatsSection } from "@/components/sections/github-stats-section";
 import { ProjectsExplorer } from "@/components/projects/projects-explorer";
-import { RevealOnScroll } from "@/components/ui/reveal-on-scroll";
 import { sections } from "@/content/sections";
 import {
   getAllProjects,
@@ -28,38 +27,26 @@ export default function Home() {
     <>
       <HeroSection stats={stats} />
       <LiveSitesSection />
-      <RevealOnScroll>
-        <AboutSection />
-      </RevealOnScroll>
-      <RevealOnScroll>
-        <ExperienceSection />
-      </RevealOnScroll>
-      <RevealOnScroll>
-        <TechStackSection />
-      </RevealOnScroll>
-      <RevealOnScroll>
-        <section id="projects" aria-labelledby="projects-heading" className="mx-auto max-w-5xl px-6 pt-12 pb-4">
-          <h2 id="projects-heading" className="text-2xl font-semibold text-foreground">
-            {sections.projects.heading}
-          </h2>
-          <p className="mt-2 max-w-2xl text-muted">{sections.projects.intro}</p>
-          <div className="mt-6">
-            <ProjectsExplorer
-              projects={allProjects}
-              categories={categories}
-              languages={languages}
-              topics={topics}
-            />
-          </div>
-        </section>
-      </RevealOnScroll>
+      <AboutSection />
+      <ExperienceSection />
+      <TechStackSection />
+      <section id="projects" aria-labelledby="projects-heading" className="mx-auto max-w-5xl px-6 pt-12 pb-4">
+        <h2 id="projects-heading" className="text-2xl font-semibold text-foreground">
+          {sections.projects.heading}
+        </h2>
+        <p className="mt-2 max-w-2xl text-muted">{sections.projects.intro}</p>
+        <div className="mt-6">
+          <ProjectsExplorer
+            projects={allProjects}
+            categories={categories}
+            languages={languages}
+            topics={topics}
+          />
+        </div>
+      </section>
 
-      <RevealOnScroll>
-        <GithubStatsSection projects={allProjects} />
-      </RevealOnScroll>
-      <RevealOnScroll>
-        <ContactSection />
-      </RevealOnScroll>
+      <GithubStatsSection projects={allProjects} />
+      <ContactSection />
       <DevopsHubSection />
     </>
   );

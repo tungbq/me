@@ -24,5 +24,19 @@ export const liveSites = {
       description:
         "One place to find my open source DevOps projects and learning paths.",
     },
+    {
+      name: "DevOps Projects",
+      url: "https://devopsproject.tungbq.dev",
+      host: "devopsproject.tungbq.dev",
+      description:
+        "Case studies you can run yourself: GitOps on Kubernetes, a web app on one server, and AWS with Terraform.",
+    },
+    {
+      name: "DevOps Toolkit",
+      url: "https://devopstoolkit.tungbq.dev",
+      host: "devopstoolkit.tungbq.dev",
+      description:
+        "Terraform, kubectl, Helm, Ansible and the big cloud CLIs in one container image.",
+    },
   ],
 };

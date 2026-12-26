@@ -2,11 +2,6 @@
 // inline in the components. Kept here so wording stays editable in one place
 // alongside the other content/ files.
 export const sections = {
-  featured: {
-    heading: "Featured",
-    intro:
-      "The ones I'd point at first — the projects people actually clone, star, and come back to.",
-  },
   projects: {
     heading: "Projects",
     intro:

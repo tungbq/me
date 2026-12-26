@@ -22,21 +22,30 @@ export function HeroSection({ stats }: { stats: ProfileStats }) {
           <p className="mt-3 max-w-xl text-muted">{siteConfig.tagline}</p>
         </div>
 
-        <div className="flex gap-3">
+        <div className="flex flex-wrap gap-3">
+          <a
+            href="#projects"
+            className="rounded-md bg-accent inline-flex min-h-11 items-center px-4 text-sm font-medium text-background transition-all duration-200 hover:-translate-y-0.5 hover:bg-accent-2 hover:shadow-lg hover:shadow-accent-2/30"
+          >
+            View projects
+          </a>
           <a
             href={siteConfig.socials.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-md border border-border px-4 py-2 text-sm font-medium text-foreground transition-all duration-200 hover:-translate-y-0.5 hover:bg-surface hover:shadow-md"
+            className="rounded-md border border-border inline-flex min-h-11 items-center px-4 text-sm font-medium text-foreground transition-all duration-200 hover:-translate-y-0.5 hover:bg-surface hover:shadow-md"
           >
             GitHub
             <span className="sr-only"> (opens in new tab)</span>
           </a>
           <a
-            href="#projects"
-            className="rounded-md bg-accent px-4 py-2 text-sm font-medium text-background transition-all duration-200 hover:-translate-y-0.5 hover:bg-accent-2 hover:shadow-lg hover:shadow-accent-2/30"
+            href={siteConfig.socials.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-md border border-border inline-flex min-h-11 items-center px-4 text-sm font-medium text-foreground transition-all duration-200 hover:-translate-y-0.5 hover:bg-surface hover:shadow-md"
           >
-            View projects
+            LinkedIn
+            <span className="sr-only"> (opens in new tab)</span>
           </a>
         </div>
 

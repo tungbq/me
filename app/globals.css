@@ -47,6 +47,11 @@ body {
   outline-offset: 2px;
 }
 
+/* Keep section headings clear of the sticky header */
+html {
+  scroll-padding-top: 4rem;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;

@@ -5,7 +5,6 @@ import { ContactSection } from "@/components/sections/contact-section";
 import { ExperienceSection } from "@/components/sections/experience-section";
 import { DevopsHubSection } from "@/components/sections/devops-hub-section";
 import { TechStackSection } from "@/components/sections/tech-stack-section";
-import { FeaturedProjects } from "@/components/sections/featured-projects";
 import { GithubStatsSection } from "@/components/sections/github-stats-section";
 import { ProjectsExplorer } from "@/components/projects/projects-explorer";
 import { RevealOnScroll } from "@/components/ui/reveal-on-scroll";
@@ -13,7 +12,6 @@ import { sections } from "@/content/sections";
 import {
   getAllProjects,
   getCategories,
-  getFeaturedProjects,
   getLanguages,
   getProfileStats,
   getTopics,
@@ -22,7 +20,6 @@ import {
 export default function Home() {
   const stats = getProfileStats();
   const allProjects = getAllProjects();
-  const featuredProjects = getFeaturedProjects();
   const categories = getCategories();
   const languages = getLanguages();
   const topics = getTopics();
@@ -40,10 +37,8 @@ export default function Home() {
       <RevealOnScroll>
         <TechStackSection />
       </RevealOnScroll>
-      <FeaturedProjects projects={featuredProjects} />
-
       <RevealOnScroll>
-        <section id="projects" aria-labelledby="projects-heading" className="mx-auto max-w-5xl px-6 pt-4 pb-4">
+        <section id="projects" aria-labelledby="projects-heading" className="mx-auto max-w-5xl px-6 pt-12 pb-4">
           <h2 id="projects-heading" className="text-2xl font-semibold text-foreground">
             {sections.projects.heading}
           </h2>

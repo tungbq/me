@@ -16,6 +16,29 @@ export function ExperienceSection() {
           </li>
         ))}
       </ul>
+      <h3 className="mt-10 text-lg font-semibold text-foreground">{experience.timelineHeading}</h3>
+      <ol className="mt-4 border-l border-border">
+        {experience.timeline.map((job) => (
+          <li key={`${job.period} ${job.focus}`} className="relative pb-7 pl-5 last:pb-0">
+            <span
+              aria-hidden="true"
+              className="absolute -left-[5px] top-1.5 size-2.5 rounded-full bg-accent-2"
+            />
+            <p className="text-sm text-accent-2">{job.period}</p>
+            <h4 className="mt-1 font-medium text-foreground">
+              {job.role} · {job.focus}
+            </h4>
+            <p className="mt-1 max-w-2xl text-sm leading-relaxed text-muted">{job.summary}</p>
+            <ul aria-label="Tools" className="mt-2 flex flex-wrap gap-2">
+              {job.tools.map((tool) => (
+                <li key={tool} className="rounded-full border border-border px-2.5 py-0.5 text-xs text-muted">
+                  {tool}
+                </li>
+              ))}
+            </ul>
+          </li>
+        ))}
+      </ol>
     </section>
   );
 }

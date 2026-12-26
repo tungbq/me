@@ -21,10 +21,6 @@ export function getAllProjects(): Project[] {
   return allProjects;
 }
 
-export function getFeaturedProjects(): Project[] {
-  return allProjects.filter((p) => p.featured);
-}
-
 export function getProfileStats() {
   return githubData.profile;
 }

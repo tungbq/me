@@ -4,14 +4,15 @@ import type { Project } from "@/types/github";
 
 export function ProjectCard({ project }: { project: Project }) {
   return (
-    <article className="group flex flex-col gap-3 rounded-lg border border-border bg-surface p-5 transition-all duration-300 hover:-translate-y-1 hover:border-accent-2/40 hover:shadow-lg hover:shadow-accent-2/10">
+    <article className="group relative flex h-full flex-col gap-3 rounded-lg border border-border bg-surface p-5 transition-all duration-300 hover:-translate-y-1 hover:border-accent-2/40 hover:shadow-lg hover:shadow-accent-2/10">
       <div className="flex items-start justify-between gap-3">
         <h3 className="text-lg font-semibold text-foreground">
           <a
             href={project.stats.htmlUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="transition-colors hover:text-accent"
+            // The link covers the whole card, so it is easy to tap
+            className="transition-colors after:absolute after:inset-0 after:rounded-lg hover:text-accent"
           >
             {project.title}
             <span className="sr-only"> (opens in new tab)</span>

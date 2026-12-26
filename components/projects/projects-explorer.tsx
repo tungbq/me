@@ -15,9 +15,9 @@ const SORT_LABEL: Record<SortBy, string> = {
   name: "Name (A–Z)",
 };
 
-// Three rows at the lg:grid-cols-3 breakpoint before the grid needs a
+// Two rows at the lg:grid-cols-3 breakpoint before the grid needs a
 // "Show more" -- keeps the initial view scannable as the curated list grows.
-const DEFAULT_VISIBLE_PROJECTS = 9;
+const DEFAULT_VISIBLE_PROJECTS = 6;
 
 export function ProjectsExplorer({
   projects,
@@ -36,6 +36,7 @@ export function ProjectsExplorer({
   const [selectedTopics, setSelectedTopics] = useState<string[]>([]);
   const [sortBy, setSortBy] = useState<SortBy>("default");
   const [expandedProjects, setExpandedProjects] = useState(false);
+  const [filtersOpen, setFiltersOpen] = useState(false);
 
   const fuse = useMemo(
     () =>
@@ -94,24 +95,36 @@ export function ProjectsExplorer({
           />
         </div>
 
-        <FilterButtonGroup
-          legend="Filter by category"
-          options={categories}
-          active={category}
-          onChange={setCategory}
-        />
-        <FilterButtonGroup
-          legend="Filter by language"
-          options={languages}
-          active={language}
-          onChange={setLanguage}
-        />
-        <TagCloud
-          legend="Filter by topic"
-          options={topics}
-          active={selectedTopics}
-          onToggle={toggleTopic}
-        />
+        {/* Phones start with the projects; the filters open on request */}
+        <button
+          type="button"
+          aria-expanded={filtersOpen}
+          aria-controls="project-filters"
+          onClick={() => setFiltersOpen((open) => !open)}
+          className="min-h-11 rounded-md border border-border px-4 text-sm font-medium text-foreground sm:hidden"
+        >
+          {filtersOpen ? "Hide filters" : "Filter projects"}
+        </button>
+        <div id="project-filters" className={`${filtersOpen ? "flex" : "hidden sm:flex"} flex-col gap-4`}>
+          <FilterButtonGroup
+            legend="Filter by category"
+            options={categories}
+            active={category}
+            onChange={setCategory}
+          />
+          <FilterButtonGroup
+            legend="Filter by language"
+            options={languages}
+            active={language}
+            onChange={setLanguage}
+          />
+          <TagCloud
+            legend="Filter by topic"
+            options={topics}
+            active={selectedTopics}
+            onToggle={toggleTopic}
+          />
+        </div>
 
         <div className="flex flex-wrap items-center justify-between gap-3 text-sm text-muted">
           <p aria-live="polite">

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { MobileNav } from "@/components/layout/mobile-nav";
+import { NavLinks } from "@/components/layout/nav-links";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { siteConfig } from "@/lib/site-config";
 
@@ -13,22 +14,13 @@ const NAV_LINKS = [
 
 export function SiteHeader() {
   return (
-    <header className="border-b border-border">
-      <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+    <header className="sticky top-0 z-40 border-b border-border bg-background/90 backdrop-blur">
+      <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-3">
         <Link href="/" className="font-semibold text-foreground">
           {siteConfig.name}
         </Link>
         <nav aria-label="Main" className="hidden items-center gap-6 sm:flex">
-          {NAV_LINKS.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              className="group relative text-sm text-muted transition-colors hover:text-foreground"
-            >
-              {link.label}
-              <span className="absolute -bottom-1 left-0 h-0.5 w-0 bg-accent-2 transition-all duration-200 group-hover:w-full" />
-            </a>
-          ))}
+          <NavLinks links={NAV_LINKS} />
           <ThemeToggle />
         </nav>
 

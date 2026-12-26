@@ -47,30 +47,15 @@ body {
   outline-offset: 2px;
 }
 
+/* Keep section headings clear of the sticky header */
+html {
+  scroll-padding-top: 4rem;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
   }
-}
-
-@keyframes fade-up-in {
-  from {
-    opacity: 0;
-    transform: translateY(16px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.reveal {
-  opacity: 0;
-  transform: translateY(16px);
-}
-
-.reveal.revealed {
-  animation: fade-up-in 400ms ease-out forwards;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -81,10 +66,5 @@ body {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
-  }
-
-  .reveal {
-    opacity: 1;
-    transform: none;
   }
 }

@@ -8,7 +8,7 @@ export function LiveSitesSection() {
         {liveSites.heading}
       </h2>
       <p className="mt-2 max-w-2xl text-muted">{liveSites.intro}</p>
-      <ul className="mt-6 grid gap-4 sm:grid-cols-2">
+      <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {liveSites.sites.map((site) => (
           <li key={site.url}>
             <a

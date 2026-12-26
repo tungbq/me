@@ -3,13 +3,18 @@
 export const experience = {
   heading: "Experience",
   intro:
-    "About 7 years in DevOps and 8+ in software, starting in automation testing. These days I move applications to the cloud and build the pipelines that release them.",
+    "About 7 years in DevOps and 8+ in software, starting in automation testing. I have built delivery for cloud web platforms, 5G, and embedded and IoT products. These days I move applications to the cloud and build the pipelines that release them.",
   role: "Senior DevOps & Cloud Engineer",
   highlights: [
     {
       title: "Cloud migration to Azure",
       description:
         "Moved web applications, APIs and databases off on-premises servers with Terraform, App Service, Static Web Apps, Azure SQL and Front Door, plus the DNS and traffic routing that lets each app switch over on its own.",
+    },
+    {
+      title: "Kubernetes on Azure",
+      description:
+        "Provisioned and ran AKS clusters, with Azure DevOps pipelines that build, test and release microservices through development, staging and production.",
     },
     {
       title: "Shared release pipelines",
@@ -24,7 +29,55 @@ export const experience = {
     {
       title: "Observability and performance",
       description:
-        "Built Dynatrace service-level dashboards to guide a migration, and k6 load tests that trace response time layer by layer.",
+        "Built Dynatrace service-level dashboards to guide a migration, ELK monitoring and alerting, and k6 load tests that trace response time layer by layer.",
+    },
+    {
+      title: "Quality and security in CI",
+      description:
+        "Added code analysis and dependency scanning to pipelines with Snyk, SonarQube, Coverity and Black Duck.",
+    },
+  ],
+  timelineHeading: "Career",
+  timeline: [
+    {
+      period: "2024 – now",
+      role: "Senior DevOps Engineer",
+      focus: "Cloud migration and enterprise delivery",
+      summary:
+        "Infrastructure and CI/CD on Azure and on-premises for .NET, IIS, desktop, Java and microservice applications. Moving applications to Azure with infrastructure as code, and Jenkins pipelines to Azure DevOps.",
+      tools: ["Azure", "AKS", "Terraform", "Azure DevOps", "Dynatrace", "Snyk", "IIS", "PowerShell"],
+    },
+    {
+      period: "2024",
+      role: "Senior DevOps Engineer",
+      focus: "Cloud web platform",
+      summary:
+        "Azure infrastructure and AKS for a microservice web application, with release pipelines across environments and resource provisioning through ARM templates and Azure CLI.",
+      tools: ["AKS", "Azure DevOps", "ARM templates", "Azure CLI"],
+    },
+    {
+      period: "2021 – 2024",
+      role: "Senior DevOps Engineer",
+      focus: "5G application delivery",
+      summary:
+        "End-to-end Jenkins pipelines, Python and Groovy libraries that connect CI to issue tracking and test management, Ansible-provisioned build agents, faster builds with Incredibuild, and a new branching strategy.",
+      tools: ["Jenkins", "Groovy", "Python", "Ansible", "Docker", "Podman", "Artifactory", "ELK"],
+    },
+    {
+      period: "2020 – 2021",
+      role: "DevOps Engineer",
+      focus: "Embedded and IoT platform",
+      summary:
+        "Build, test and release pipelines for embedded and IoT products, Azure infrastructure through Terraform, lower build server cost by scaling VMs with the workload, and services run around the clock.",
+      tools: ["Jenkins", "Gerrit", "Terraform", "Azure", "SonarQube", "Coverity"],
+    },
+    {
+      period: "2018 – 2020",
+      role: "Software Engineer, test automation",
+      focus: "Telecom devices",
+      summary:
+        "Automated test frameworks and scripts, scheduled through Jenkins, and Jenkins and Gerrit set up with LDAP sign-in for the team.",
+      tools: ["Java", "Python", "Robot Framework", "Groovy", "Bash"],
     },
   ],
 };

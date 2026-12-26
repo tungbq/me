@@ -1,6 +1,7 @@
 import { HeroSection } from "@/components/sections/hero-section";
 import { AboutSection } from "@/components/sections/about-section";
 import { ContactSection } from "@/components/sections/contact-section";
+import { ExperienceSection } from "@/components/sections/experience-section";
 import { DevopsHubSection } from "@/components/sections/devops-hub-section";
 import { TechStackSection } from "@/components/sections/tech-stack-section";
 import { FeaturedProjects } from "@/components/sections/featured-projects";
@@ -32,10 +33,7 @@ export default function Home() {
         <AboutSection />
       </RevealOnScroll>
       <RevealOnScroll>
-        <ContactSection />
-      </RevealOnScroll>
-      <RevealOnScroll>
-        <DevopsHubSection />
+        <ExperienceSection />
       </RevealOnScroll>
       <RevealOnScroll>
         <TechStackSection />
@@ -62,6 +60,10 @@ export default function Home() {
       <RevealOnScroll>
         <GithubStatsSection projects={allProjects} />
       </RevealOnScroll>
+      <RevealOnScroll>
+        <ContactSection />
+      </RevealOnScroll>
+      <DevopsHubSection />
     </>
   );
 }

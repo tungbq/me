@@ -1,1 +1,1 @@
-tungbq — DevOps Engineer. Kubernetes, Terraform, CI/CD, cloud infrastructure automation.
+tungbq — Senior DevOps & Cloud Engineer. Azure, Terraform, CI/CD, cloud migration.

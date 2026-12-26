@@ -5,10 +5,10 @@ import { siteConfig } from "@/lib/site-config";
 
 const NAV_LINKS = [
   { href: "#about", label: "About" },
-  { href: "#contact", label: "Contact" },
-  { href: "#devops-hub", label: "DevOps Hub" },
+  { href: "#experience", label: "Experience" },
   { href: "#stack", label: "Stack" },
   { href: "#projects", label: "Projects" },
+  { href: "#contact", label: "Contact" },
 ];
 
 export function SiteHeader() {

@@ -18,7 +18,7 @@ export function HeroSection({ stats }: { stats: ProfileStats }) {
       <div className="flex flex-col gap-4">
         <div>
           <h1 className="text-4xl font-bold text-foreground">{siteConfig.author}</h1>
-          <p className="mt-1 text-lg text-accent">DevOps Engineer</p>
+          <p className="mt-1 text-lg text-accent">Senior DevOps &amp; Cloud Engineer</p>
           <p className="mt-3 max-w-xl text-muted">{siteConfig.tagline}</p>
         </div>
 

@@ -19,7 +19,7 @@ export const experience = {
     {
       title: "Platform migrations",
       description:
-        "Migrated 100+ repositories to GitHub with their history and pipelines, and rebuilt Jenkins jobs as Azure DevOps pipelines with guides for the teams switching.",
+        "Migrated about 100 repositories to GitHub with their history and pipelines, and rebuilt Jenkins jobs as Azure DevOps pipelines with guides for the teams switching.",
     },
     {
       title: "Observability and performance",

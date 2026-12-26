@@ -4,7 +4,7 @@
 
 DevOps portfolio homepage for [tungbq](https://github.com/tungbq), built with Next.js and deployed as a static export to GitHub Pages.
 
-**Live:** https://tungbq.github.io/me/
+**Live:** https://tungbq.dev
 
 > Repo Settings → Pages → Source must be set to **GitHub Actions** (not "Deploy from a branch") for the workflow below to publish anything.
 
@@ -28,7 +28,7 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 No local Chrome and a zero-quota PageSpeed Insights API meant a real Lighthouse
 score couldn't be captured this pass — numbers below are placeholders, not
-measurements. Re-run `npx lighthouse https://tungbq.github.io/me/ --view`
+measurements. Re-run `npx lighthouse https://tungbq.dev --view`
 or https://pagespeed.web.dev/ once a scoring tool is available, and replace
 this table.
 

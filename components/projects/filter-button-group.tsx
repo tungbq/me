@@ -18,7 +18,7 @@ export function FilterButtonGroup({
           type="button"
           aria-pressed={active === option}
           onClick={() => onChange(option)}
-          className={`rounded-full border px-3 py-1 text-xs transition-colors ${
+          className={`rounded-full border px-3 py-1 text-xs transition-colors max-sm:min-h-11 max-sm:px-4 ${
             active === option
               ? "border-accent bg-accent text-background"
               : "border-border text-muted hover:text-foreground"

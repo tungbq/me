@@ -29,7 +29,7 @@ export function TagCloud({
   const hiddenCount = options.length - visible.length;
 
   return (
-    <fieldset className="flex flex-wrap items-center gap-1.5">
+    <fieldset className="flex flex-wrap items-center gap-1.5 max-sm:gap-2">
       <legend className="sr-only">{legend}</legend>
       {visible.map((option) => {
         const isActive = active.includes(option);
@@ -39,7 +39,7 @@ export function TagCloud({
             type="button"
             aria-pressed={isActive}
             onClick={() => onToggle(option)}
-            className={`rounded-full border px-2 py-0.5 text-xs transition-colors ${
+            className={`rounded-full border px-2 py-0.5 text-xs max-sm:min-h-9 max-sm:px-3 transition-colors ${
               isActive
                 ? "border-accent bg-accent text-background"
                 : "border-border text-muted hover:text-foreground"
@@ -54,7 +54,7 @@ export function TagCloud({
           type="button"
           aria-expanded={false}
           onClick={() => setExpanded(true)}
-          className="rounded-full border border-accent/40 px-2 py-0.5 text-xs font-medium text-accent transition-colors hover:border-accent hover:bg-accent/10"
+          className="rounded-full border border-accent/40 px-2 py-0.5 text-xs max-sm:min-h-9 max-sm:px-3 font-medium text-accent transition-colors hover:border-accent hover:bg-accent/10"
         >
           +{hiddenCount} more
         </button>
@@ -64,7 +64,7 @@ export function TagCloud({
           type="button"
           aria-expanded={true}
           onClick={() => setExpanded(false)}
-          className="rounded-full border border-accent/40 px-2 py-0.5 text-xs font-medium text-accent transition-colors hover:border-accent hover:bg-accent/10"
+          className="rounded-full border border-accent/40 px-2 py-0.5 text-xs max-sm:min-h-9 max-sm:px-3 font-medium text-accent transition-colors hover:border-accent hover:bg-accent/10"
         >
           Show less
         </button>

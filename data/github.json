@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26",
+  "generatedAt": "2026-12-27",
   "profile": {
     "login": "tungbq",
     "name": "Tung Leo",
     "avatarUrl": "https://avatars.githubusercontent.com/u/85242618?v=4",
-    "followers": 280,
+    "followers": 281,
     "publicRepos": 252,
     "totalStars": 2366
   },
@@ -195,7 +195,7 @@
         "terraform"
       ],
       "htmlUrl": "https://github.com/tungbq/devops-basics",
-      "pushedAt": "2026-12-26T09:43:57Z",
+      "pushedAt": "2026-12-26T10:30:09Z",
       "archived": false,
       "contributors": 42
     },
@@ -243,7 +243,7 @@
       "description": "Collection of DevOps projects to level up your DevOps skills",
       "stars": 104,
       "forks": 50,
-      "language": "HCL",
+      "language": "Shell",
       "topics": [
         "aws",
         "azure",
@@ -258,7 +258,7 @@
         "terraform"
       ],
       "htmlUrl": "https://github.com/tungbq/devops-project",
-      "pushedAt": "2026-09-22T23:45:21Z",
+      "pushedAt": "2026-12-27T08:24:53Z",
       "archived": false,
       "contributors": 6
     },
@@ -286,7 +286,7 @@
         "terraform"
       ],
       "htmlUrl": "https://github.com/tungbq/devops-toolkit",
-      "pushedAt": "2026-12-26T02:44:43Z",
+      "pushedAt": "2026-12-26T10:37:38Z",
       "archived": false,
       "contributors": 9
     },

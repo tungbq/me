@@ -3,7 +3,7 @@
 export const experience = {
   heading: "Experience",
   intro:
-    "About 7 years in DevOps and 8+ in software, starting in automation testing. I have built delivery for cloud web platforms, 5G, and embedded and IoT products. These days I move applications to the cloud and build the pipelines that release them.",
+    "About 7 years in DevOps and 8+ in software, starting in automation testing. I have built delivery for cloud web platforms, telecom, and embedded and IoT products. These days I move applications to the cloud and build the pipelines that release them.",
   role: "Senior DevOps & Cloud Engineer",
   highlights: [
     {
@@ -18,7 +18,7 @@ export const experience = {
       line: "containers",
       icon: "containers",
       description:
-        "Provisioned and ran AKS clusters, with Azure DevOps pipelines that build, test and release microservices through development, staging and production.",
+        "Managed and maintained AKS infrastructure for a microservice application: releases, storage and backups, cost reviews, and the pipelines that rebuild a full environment in an emergency.",
     },
     {
       title: "Shared release pipelines",
@@ -32,21 +32,21 @@ export const experience = {
       line: "iac",
       icon: "migration",
       description:
-        "Migrated about 100 repositories to GitHub with their history and pipelines, and rebuilt Jenkins jobs as Azure DevOps pipelines with guides for the teams switching.",
+        "Moved repositories to GitHub with their history, pull requests and pipelines, and rebuilt Jenkins jobs as Azure DevOps pipelines with guides for the teams switching.",
     },
     {
       title: "Observability and performance",
       line: "observability",
       icon: "observability",
       description:
-        "Built Dynatrace service-level dashboards to guide a migration, ELK monitoring and alerting, and k6 load tests that trace response time layer by layer.",
+        "Built Dynatrace service-level dashboards to guide a migration, Prometheus, Grafana and Elastic Stack monitoring with alerts, and k6 load tests that trace response time layer by layer.",
     },
     {
       title: "Quality and security in CI",
       line: "security",
       icon: "security",
       description:
-        "Added code analysis and dependency scanning to pipelines with Snyk, SonarQube, Coverity and Black Duck.",
+        "Added code analysis and dependency scanning to pipelines with Snyk, SonarQube, Coverity and Black Duck, and a pipeline that builds and scans service images every day.",
     },
     {
       title: "On-premises platforms",
@@ -72,43 +72,43 @@ export const experience = {
       line: "cloud",
       summary:
         "Infrastructure and CI/CD on Azure and on-premises for .NET, IIS, desktop, Java and microservice applications. Moving applications to Azure with infrastructure as code, and Jenkins pipelines to Azure DevOps.",
-      tools: ["Azure", "AKS", "Terraform", "Azure DevOps", "Dynatrace", "Snyk", "IIS", "PowerShell"],
+      tools: ["Azure", "Container Apps", "Terraform", "Azure DevOps", "Dynatrace", "Snyk", "IIS", "PowerShell"],
     },
     {
       period: "2024",
       role: "Senior DevOps Engineer",
-      focus: "Cloud web platform",
+      focus: "Cloud web platforms",
       line: "containers",
       summary:
-        "Azure infrastructure and AKS for a microservice web application, with release pipelines across environments and resource provisioning through ARM templates and Azure CLI.",
-      tools: ["AKS", "Azure DevOps", "ARM templates", "Azure CLI"],
+        "Three client projects. Managed and maintained Azure and AKS infrastructure for a microservice application, set up monitoring and HTTPS access for a web application's test environment, and introduced versioned release branches for a platform with many services.",
+      tools: ["AKS", "Azure DevOps", "GitLab CI", "Prometheus", "Grafana", "HAProxy", "ARM templates"],
     },
     {
       period: "2021 – 2024",
       role: "Senior DevOps Engineer",
-      focus: "5G application delivery",
+      focus: "Telecom product",
       line: "cicd",
       summary:
-        "End-to-end Jenkins pipelines, Python and Groovy libraries that connect CI to issue tracking and test management, Ansible-provisioned build agents, faster builds with Incredibuild, and a new branching strategy.",
-      tools: ["Jenkins", "Groovy", "Python", "Ansible", "Docker", "Podman", "Artifactory", "ELK"],
+        "Jenkins pipelines in a shared Groovy library, testing across several release streams, Ansible-provisioned build agents, faster builds with Incredibuild, and Elastic Stack monitoring for build servers. Reviewed code and helped lead the DevOps team.",
+      tools: ["Jenkins", "Groovy", "Python", "Ansible", "Docker", "Podman", "Artifactory", "Elastic Stack"],
     },
     {
-      period: "2020 – 2021",
+      period: "2019 – 2022",
       role: "DevOps Engineer",
-      focus: "Embedded and IoT platform",
+      focus: "Embedded and IoT products",
       line: "iac",
       summary:
-        "Build, test and release pipelines for embedded and IoT products, Azure infrastructure through Terraform, lower build server cost by scaling VMs with the workload, and services run around the clock.",
-      tools: ["Jenkins", "Gerrit", "Terraform", "Azure", "SonarQube", "Coverity"],
+        "Supported a large Jenkins build and release system for IoT firmware in an international team: jobs as code, automatic code review checks, and Docker build environments on Azure created with Terraform. Also wrote Python and C tests that ran every night on real devices.",
+      tools: ["Jenkins", "Gerrit", "Terraform", "Azure", "Docker", "SonarQube", "Coverity", "Python"],
     },
     {
-      period: "2018 – 2020",
+      period: "2018 – 2019",
       role: "Software Engineer, test automation",
       focus: "Telecom devices",
       line: "scripting",
       summary:
-        "Automated test frameworks and scripts, scheduled through Jenkins, and Jenkins and Gerrit set up with LDAP sign-in for the team.",
-      tools: ["Java", "Python", "Robot Framework", "Groovy", "Bash"],
+        "Automated tests for VoIP desk phones, connected to Jenkins, and Jenkins and Gerrit set up with LDAP sign-in for the team.",
+      tools: ["Java", "Groovy", "Python", "Robot Framework", "Selenium", "Bash"],
     },
   ],
 } as const;

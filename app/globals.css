@@ -38,6 +38,7 @@
 [data-line="scripting"] { --line: #15803d; --fill: #15803d; }
 [data-line="platforms"] { --line: #475569; --fill: #475569; }
 [data-line="ai"] { --line: #a21caf; --fill: #a21caf; }
+[data-line="more"] { --line: #0d1526; --fill: #0d1526; }
 .dark [data-line="cloud"] { --line: #7eb0ff; }
 .dark [data-line="iac"] { --line: #b79cff; }
 .dark [data-line="cicd"] { --line: #ff9d5c; }
@@ -47,6 +48,7 @@
 .dark [data-line="scripting"] { --line: #6ddc8b; }
 .dark [data-line="platforms"] { --line: #a9b8cc; }
 .dark [data-line="ai"] { --line: #f58be8; }
+.dark [data-line="more"] { --line: #f4f7fc; }
 
 @theme inline {
   --color-background: var(--background);

@@ -11,8 +11,8 @@ interface MapSize {
   stationXs: number[];
 }
 
-const LARGE: MapSize = { width: 700, rowGap: 48, labelWidth: 126, end: 646, stationXs: [172, 267, 362, 457] };
-const SMALL: MapSize = { width: 345, rowGap: 38, labelWidth: 126, end: 294, stationXs: [] };
+const LARGE: MapSize = { width: 700, rowGap: 46, labelWidth: 126, end: 646, stationXs: [172, 267, 362, 457] };
+const SMALL: MapSize = { width: 345, rowGap: 36, labelWidth: 126, end: 294, stationXs: [] };
 
 const TOP = 34;
 const TRACK_GAP = 13;
@@ -27,7 +27,7 @@ function DeliveryMapDrawing({ size, className }: { size: MapSize; className: str
     <svg
       viewBox={`0 0 ${size.width} ${height}`}
       role="img"
-      aria-label="Map: cloud, on-premises, infrastructure, CI/CD, AI and automation, containers, observability, security and scripting lines all lead to production"
+      aria-label="Map: cloud, on-premises, infrastructure, CI/CD, AI and automation, containers, observability, security, scripting and more DevOps lines all lead to production"
       className={className}
     >
       {deliveryMap.map(({ line, label, stations }, index) => {

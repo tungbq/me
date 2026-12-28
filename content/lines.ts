@@ -32,7 +32,7 @@ export const deliveryMap: { line: Line; label: string; stations: string[] }[] = 
   { line: "cicd", label: "CI/CD", stations: ["Azure DevOps", "Jenkins", "GitHub Actions", "Gerrit"] },
   { line: "ai", label: "AI & Automation", stations: ["Azure AI", "n8n", "Hermes Agent", "Claude Code"] },
   { line: "containers", label: "Containers", stations: ["Docker", "Kubernetes", "Helm", "Podman"] },
-  { line: "observability", label: "Observability", stations: ["Dynatrace", "ELK", "k6"] },
+  { line: "observability", label: "Observability", stations: ["Dynatrace", "ELK", "Azure Monitor"] },
   { line: "security", label: "Security", stations: ["Snyk", "SonarQube", "Coverity", "Black Duck"] },
   { line: "scripting", label: "Scripting", stations: ["Python", "Bash", "PowerShell", "Groovy"] },
 ];

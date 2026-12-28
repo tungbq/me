@@ -60,6 +60,7 @@ export const techStack: TechStackGroup[] = [
     items: [
       { name: "Monitoring & Alerting", tagMatch: ["monitoring"] },
       { name: "Dynatrace", tagMatch: [] },
+      { name: "Azure Monitor", tagMatch: [] },
       { name: "ELK", tagMatch: [] },
       { name: "k6", tagMatch: [] },
     ],

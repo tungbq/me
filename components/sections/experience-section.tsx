@@ -1,5 +1,6 @@
 import { Activity, Bot, Boxes, CloudUpload, GitMerge, Server, ShieldCheck, Workflow } from "lucide-react";
 import { CareerTimeline } from "@/components/sections/career-timeline";
+import { SelectedWork } from "@/components/sections/selected-work";
 import { Section } from "@/components/ui/section";
 import { experience } from "@/content/experience";
 
@@ -33,6 +34,7 @@ export function ExperienceSection() {
           );
         })}
       </ul>
+      <SelectedWork />
       <h3 className="mt-14 text-2xl font-bold text-foreground">{experience.timelineHeading}</h3>
       <CareerTimeline />
     </Section>

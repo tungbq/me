@@ -20,6 +20,9 @@ export const techStack: TechStackGroup[] = [
     line: "cloud",
     items: [
       { name: "Azure", tagMatch: ["azure"] },
+      { name: "App Service", tagMatch: [] },
+      { name: "Azure SQL", tagMatch: [] },
+      { name: "Front Door", tagMatch: [] },
       { name: "AWS", tagMatch: ["aws"] },
     ],
   },
@@ -41,6 +44,7 @@ export const techStack: TechStackGroup[] = [
       { name: "Terraform", tagMatch: ["terraform"] },
       { name: "Ansible", tagMatch: ["ansible"] },
       { name: "ARM templates", tagMatch: [] },
+      { name: "Azure CLI", tagMatch: [] },
     ],
   },
   {
@@ -107,3 +111,25 @@ export const techStack: TechStackGroup[] = [
     ],
   },
 ];
+
+// Work that is wider than one tool. Each topic comes from my experience or from
+// one of my public projects.
+export const moreTopics = {
+  label: "More DevOps",
+  line: "more" as Line,
+  topics: [
+    "Cloud migration",
+    "GitOps with Argo CD",
+    "DNS and traffic routing",
+    "Microservices delivery",
+    "Release and branching strategy",
+    "Repository and pipeline migration",
+    "Service-level dashboards",
+    "Cost control",
+    "Load testing",
+    "Reverse proxies (Nginx, HAProxy)",
+    "Database migration",
+    "Container image security",
+  ],
+  link: { label: "See every topic I write about in DevOps Basics", url: "https://devops.tungbq.dev" },
+};

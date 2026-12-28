@@ -1,6 +1,6 @@
 import { Section } from "@/components/ui/section";
 import { sections } from "@/content/sections";
-import { techStack } from "@/content/tech-stack";
+import { moreTopics, techStack } from "@/content/tech-stack";
 import { getAllProjects } from "@/lib/projects";
 
 function countProjects(tagMatch: string[]): number {
@@ -35,6 +35,27 @@ export function TechStackSection() {
             </ul>
           </div>
         ))}
+        <div data-line={moreTopics.line} className="overflow-hidden rounded-lg bg-line/7 sm:col-span-2 lg:col-span-3">
+          <h3 className="bg-line px-4 py-2 text-lg font-semibold text-on-line">{moreTopics.label}</h3>
+          <ul className="flex flex-wrap gap-x-5 px-4 pt-2.5 sm:grid sm:grid-cols-2 sm:pt-3 lg:grid-cols-4">
+            {moreTopics.topics.map((topic) => (
+              <li key={topic} className="py-1 text-sm text-foreground">
+                {topic}
+              </li>
+            ))}
+          </ul>
+          <p className="px-4 pb-3 pt-1 text-sm">
+            <a
+              href={moreTopics.link.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-11 items-center font-semibold text-accent underline-offset-4 hover:underline sm:min-h-8"
+            >
+              {moreTopics.link.label}
+              <span className="sr-only"> (opens in new tab)</span>
+            </a>
+          </p>
+        </div>
       </div>
     </Section>
   );

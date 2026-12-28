@@ -1,3 +1,4 @@
+import { certifications } from "@/content/certifications";
 import { siteConfig } from "@/lib/site-config";
 
 // Static content only, sourced from siteConfig -- no user or API input
@@ -12,6 +13,13 @@ export function PersonJsonLd() {
     description: siteConfig.description,
     jobTitle: "Senior DevOps & Cloud Engineer",
     email: siteConfig.email,
+    hasCredential: certifications.items.map((item) => ({
+      "@type": "EducationalOccupationalCredential",
+      credentialCategory: "certification",
+      name: `${item.issuer} Certified: ${item.name} (${item.code})`,
+      url: item.url,
+      recognizedBy: { "@type": "Organization", name: item.issuer },
+    })),
     address: {
       "@type": "PostalAddress",
       ...siteConfig.location,

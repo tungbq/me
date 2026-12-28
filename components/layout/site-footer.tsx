@@ -8,20 +8,20 @@ const SOCIAL_LINKS = [
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-border">
-      <div className="mx-auto flex max-w-5xl flex-col gap-3 px-6 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
+    <footer>
+      <div className="mx-auto flex max-w-6xl flex-col gap-3 px-6 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
         <p>
           &copy; {new Date().getFullYear()} {siteConfig.author}. Project data
           refreshed weekly from GitHub.
         </p>
-        <nav aria-label="Social links" className="flex gap-4">
+        <nav aria-label="Social links" className="-mx-2 flex gap-1">
           {SOCIAL_LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="transition-colors hover:text-foreground"
+              className="inline-flex min-h-11 items-center px-2 transition-colors hover:text-foreground"
             >
               {link.label}
               <span className="sr-only"> (opens in new tab)</span>

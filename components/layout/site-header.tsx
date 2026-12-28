@@ -1,4 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
+import icon from "@/app/icon.png";
 import { MobileNav } from "@/components/layout/mobile-nav";
 import { NavLinks } from "@/components/layout/nav-links";
 import { ThemeToggle } from "@/components/theme-toggle";
@@ -15,8 +17,9 @@ const NAV_LINKS = [
 export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/90 backdrop-blur">
-      <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-3">
-        <Link href="/" className="font-semibold text-foreground">
+      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-3">
+        <Link href="/" className="flex items-center gap-2.5 font-display text-lg font-bold text-foreground">
+          <Image src={icon} alt="" width={32} height={32} className="size-8" />
           {siteConfig.name}
         </Link>
         <nav aria-label="Main" className="hidden items-center gap-6 sm:flex">

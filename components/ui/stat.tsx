@@ -1,7 +1,9 @@
-export function Stat({ label, value }: { label: string; value: string | number }) {
+import type { Line } from "@/content/lines";
+
+export function Stat({ label, value, line }: { label: string; value: number; line: Line }) {
   return (
-    <div className="flex flex-col">
-      <span className="text-2xl font-semibold text-foreground">{value}</span>
+    <div data-line={line} className="flex flex-col">
+      <span className="font-display text-3xl font-bold text-line">{value.toLocaleString("en-US")}</span>
       <span className="text-sm text-muted">{label}</span>
     </div>
   );

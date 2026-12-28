@@ -1,3 +1,5 @@
+import type { Line } from "@/content/lines";
+
 export interface TechStackItem {
   name: string;
   // Curated project tags that must ALL be present (AND) for a project to
@@ -8,12 +10,14 @@ export interface TechStackItem {
 
 export interface TechStackGroup {
   label: string;
+  line: Line;
   items: TechStackItem[];
 }
 
 export const techStack: TechStackGroup[] = [
   {
     label: "Cloud",
+    line: "cloud",
     items: [
       { name: "Azure", tagMatch: ["azure"] },
       { name: "AWS", tagMatch: ["aws"] },
@@ -21,6 +25,7 @@ export const techStack: TechStackGroup[] = [
   },
   {
     label: "CI/CD",
+    line: "cicd",
     items: [
       { name: "Azure DevOps Pipelines", tagMatch: ["azure-pipelines"] },
       { name: "Jenkins", tagMatch: [] },
@@ -31,6 +36,7 @@ export const techStack: TechStackGroup[] = [
   },
   {
     label: "Infrastructure as Code",
+    line: "iac",
     items: [
       { name: "Terraform", tagMatch: ["terraform"] },
       { name: "Ansible", tagMatch: ["ansible"] },
@@ -39,6 +45,7 @@ export const techStack: TechStackGroup[] = [
   },
   {
     label: "Orchestration & Containers",
+    line: "containers",
     items: [
       { name: "Kubernetes", tagMatch: ["kubernetes"] },
       { name: "AKS", tagMatch: [] },
@@ -49,6 +56,7 @@ export const techStack: TechStackGroup[] = [
   },
   {
     label: "Observability & Performance",
+    line: "observability",
     items: [
       { name: "Monitoring & Alerting", tagMatch: ["monitoring"] },
       { name: "Dynatrace", tagMatch: [] },
@@ -58,6 +66,7 @@ export const techStack: TechStackGroup[] = [
   },
   {
     label: "Code Quality & Security",
+    line: "security",
     items: [
       { name: "Snyk", tagMatch: [] },
       { name: "SonarQube", tagMatch: [] },
@@ -67,6 +76,7 @@ export const techStack: TechStackGroup[] = [
   },
   {
     label: "Scripting",
+    line: "scripting",
     items: [
       { name: "Python", tagMatch: [] },
       { name: "Bash", tagMatch: [] },
@@ -76,6 +86,7 @@ export const techStack: TechStackGroup[] = [
   },
   {
     label: "Platforms & Servers",
+    line: "platforms",
     items: [
       { name: "Linux (RHEL)", tagMatch: [] },
       { name: "Windows Server & IIS", tagMatch: [] },

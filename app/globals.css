@@ -3,26 +3,48 @@
 
 :root {
   --background: #ffffff;
-  --surface: #f4f4f5;
-  --foreground: #18181b;
-  --muted: #52525b;
+  --surface: #f3f6fb;
+  --foreground: #0d1526;
+  --muted: #4a5568;
   --accent: #1d4ed8;
-  --accent-2: #047857;
-  --border: #e4e4e7;
+  --border: #dbe2ec;
 }
 
-/* Contrast ratios verified >= 4.5:1 against their paired background --
-   see plan phase-04 success criteria. --accent-2 (emerald) added later,
-   same verification method: 5.48:1 vs background, 4.99:1 vs surface. */
 .dark {
-  --background: #0a0a0a;
-  --surface: #18181b;
-  --foreground: #fafafa;
-  --muted: #a1a1aa;
-  --accent: #60a5fa;
-  --accent-2: #34d399;
-  --border: #27272a;
+  --background: #0d1526;
+  --surface: #152036;
+  --foreground: #f4f7fc;
+  --muted: #a8b3c7;
+  --accent: #7eb0ff;
+  --border: #2a3855;
 }
+
+/* One color per discipline, used the same way across the whole page.
+   --line:    text, icons and map lines. At least 4.5:1 on the page and on its own tint
+   --on-line: text on a --line background
+   --fill:    large solid areas with white text, the same in both themes */
+[data-line] {
+  --on-line: #ffffff;
+}
+.dark [data-line] {
+  --on-line: #0d1526;
+}
+[data-line="cloud"] { --line: #1d4ed8; --fill: #1d4ed8; }
+[data-line="iac"] { --line: #6d28d9; --fill: #6d28d9; }
+[data-line="cicd"] { --line: #c2410c; --fill: #c2410c; }
+[data-line="containers"] { --line: #0f766e; --fill: #0f766e; }
+[data-line="observability"] { --line: #92600a; --fill: #92600a; }
+[data-line="security"] { --line: #be123c; --fill: #be123c; }
+[data-line="scripting"] { --line: #15803d; --fill: #15803d; }
+[data-line="platforms"] { --line: #475569; --fill: #475569; }
+.dark [data-line="cloud"] { --line: #7eb0ff; }
+.dark [data-line="iac"] { --line: #b79cff; }
+.dark [data-line="cicd"] { --line: #ff9d5c; }
+.dark [data-line="containers"] { --line: #3fd6c2; }
+.dark [data-line="observability"] { --line: #f2c14b; }
+.dark [data-line="security"] { --line: #ff8aa0; }
+.dark [data-line="scripting"] { --line: #6ddc8b; }
+.dark [data-line="platforms"] { --line: #a9b8cc; }
 
 @theme inline {
   --color-background: var(--background);
@@ -30,16 +52,25 @@
   --color-foreground: var(--foreground);
   --color-muted: var(--muted);
   --color-accent: var(--accent);
-  --color-accent-2: var(--accent-2);
   --color-border: var(--border);
+  --color-line: var(--line);
+  --color-on-line: var(--on-line);
+  --color-fill: var(--fill);
   --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-barlow);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display), Arial, Helvetica, sans-serif;
+  text-wrap: balance;
 }
 
 :focus-visible {
@@ -52,10 +83,28 @@ html {
   scroll-padding-top: 4rem;
 }
 
+/* One release runs along each line of the map when the page opens. The map is
+   complete without it, and it ends within five seconds. */
+.map-train {
+  stroke-dasharray: 22 2000;
+  stroke-dashoffset: 22;
+  opacity: 0;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
   }
+  .map-train {
+    animation: map-train 2.6s cubic-bezier(0.45, 0, 0.4, 1) both;
+  }
+}
+
+@keyframes map-train {
+  0% { stroke-dashoffset: 22; opacity: 0; }
+  12% { opacity: 1; }
+  92% { opacity: 1; }
+  100% { stroke-dashoffset: -540; opacity: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {

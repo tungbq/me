@@ -3,10 +3,10 @@ import { LiveSitesSection } from "@/components/sections/live-sites-section";
 import { AboutSection } from "@/components/sections/about-section";
 import { ContactSection } from "@/components/sections/contact-section";
 import { ExperienceSection } from "@/components/sections/experience-section";
-import { DevopsHubSection } from "@/components/sections/devops-hub-section";
 import { TechStackSection } from "@/components/sections/tech-stack-section";
 import { GithubStatsSection } from "@/components/sections/github-stats-section";
 import { ProjectsExplorer } from "@/components/projects/projects-explorer";
+import { Section } from "@/components/ui/section";
 import { sections } from "@/content/sections";
 import {
   getAllProjects,
@@ -30,24 +30,22 @@ export default function Home() {
       <AboutSection />
       <ExperienceSection />
       <TechStackSection />
-      <section id="projects" aria-labelledby="projects-heading" className="mx-auto max-w-5xl px-6 pt-12 pb-4">
-        <h2 id="projects-heading" className="text-2xl font-semibold text-foreground">
-          {sections.projects.heading}
-        </h2>
-        <p className="mt-2 max-w-2xl text-muted">{sections.projects.intro}</p>
-        <div className="mt-6">
-          <ProjectsExplorer
-            projects={allProjects}
-            categories={categories}
-            languages={languages}
-            topics={topics}
-          />
-        </div>
-      </section>
-
+      <Section
+        id="projects"
+        headingId="projects-heading"
+        heading={sections.projects.heading}
+        intro={sections.projects.intro}
+        followsPlain
+      >
+        <ProjectsExplorer
+          projects={allProjects}
+          categories={categories}
+          languages={languages}
+          topics={topics}
+        />
+      </Section>
       <GithubStatsSection projects={allProjects} />
       <ContactSection />
-      <DevopsHubSection />
     </>
   );
 }

@@ -1,7 +1,10 @@
+import type { Line } from "@/content/lines";
 import { sections } from "@/content/sections";
 import type { Project } from "@/types/github";
 
-function topLanguages(projects: Project[], limit = 5) {
+const BAR_LINES: Line[] = ["scripting", "iac", "cloud", "security", "cicd"];
+
+function topLanguages(projects: Project[], limit: number) {
   const counts = new Map<string, number>();
   for (const project of projects) {
     const lang = project.stats.language;
@@ -12,30 +15,28 @@ function topLanguages(projects: Project[], limit = 5) {
 }
 
 export function GithubStatsSection({ projects }: { projects: Project[] }) {
-  const languages = topLanguages(projects);
+  const languages = topLanguages(projects, BAR_LINES.length);
   if (languages.length === 0) return null;
 
-  const totalTagged = languages.reduce((sum, [, count]) => sum + count, 0);
-
   return (
-    <section
-      aria-labelledby="github-stats-heading"
-      className="mx-auto max-w-5xl px-6 pt-4 pb-12"
-    >
-      <h2 id="github-stats-heading" className="text-2xl font-semibold text-foreground">
+    <section aria-labelledby="github-stats-heading" className="mx-auto max-w-6xl px-6 pb-14 sm:pb-20">
+      <h2 id="github-stats-heading" className="text-2xl font-bold text-foreground">
         {sections.languages.heading}
       </h2>
       <p className="mt-2 max-w-2xl text-muted">{sections.languages.intro}</p>
-      <ul className="mt-6 flex max-w-xl flex-col gap-2">
-        {languages.map(([language, count]) => (
-          <li key={language} className="flex items-center gap-3">
-            <span className="w-28 text-sm text-foreground">{language}</span>
-            <div className="h-2 flex-1 rounded-full bg-surface">
-              <div
-                className="h-2 rounded-full bg-accent"
-                style={{ width: `${(count / totalTagged) * 100}%` }}
-              />
-            </div>
+      <div aria-hidden="true" className="mt-6 flex h-5 gap-1 overflow-hidden rounded-md">
+        {languages.map(([language, count], index) => (
+          <div key={language} data-line={BAR_LINES[index]} className="bg-line" style={{ flexGrow: count, flexBasis: 0 }} />
+        ))}
+      </div>
+      <ul className="mt-4 flex flex-wrap gap-x-7 gap-y-2 text-sm">
+        {languages.map(([language, count], index) => (
+          <li key={language} data-line={BAR_LINES[index]} className="flex items-center gap-2">
+            <span aria-hidden="true" className="size-3 rounded-sm bg-line" />
+            <span className="font-medium text-foreground">{language}</span>
+            <span className="text-muted">
+              {count} project{count === 1 ? "" : "s"}
+            </span>
           </li>
         ))}
       </ul>

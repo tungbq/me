@@ -38,7 +38,7 @@ export function NavLinks({ links }: { links: { href: string; label: string }[] }
       >
         {link.label}
         <span
-          className={`absolute bottom-1 left-0 h-0.5 bg-accent-2 transition-all duration-200 group-hover:w-full ${
+          className={`absolute bottom-1 left-0 h-0.5 bg-accent transition-all duration-200 group-hover:w-full ${
             current ? "w-full" : "w-0"
           }`}
         />

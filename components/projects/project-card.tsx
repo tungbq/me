@@ -1,18 +1,22 @@
 import { Star, GitFork, Users, Sparkles } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
+import { categoryLine } from "@/content/lines";
 import type { Project } from "@/types/github";
 
 export function ProjectCard({ project }: { project: Project }) {
   return (
-    <article className="group relative flex h-full flex-col gap-3 rounded-lg border border-border bg-surface p-5 transition-all duration-300 hover:-translate-y-1 hover:border-accent-2/40 hover:shadow-lg hover:shadow-accent-2/10">
+    <article
+      data-line={categoryLine[project.category]}
+      className="group relative flex h-full flex-col gap-3 rounded-lg border border-border p-5 transition-colors duration-200 hover:border-line hover:bg-line/5"
+    >
       <div className="flex items-start justify-between gap-3">
-        <h3 className="text-lg font-semibold text-foreground">
+        <h3 className="text-xl font-semibold text-foreground">
           <a
             href={project.stats.htmlUrl}
             target="_blank"
             rel="noopener noreferrer"
             // The link covers the whole card, so it is easy to tap
-            className="transition-colors after:absolute after:inset-0 after:rounded-lg hover:text-accent"
+            className="transition-colors after:absolute after:inset-0 after:rounded-lg group-hover:text-line"
           >
             {project.title}
             <span className="sr-only"> (opens in new tab)</span>
@@ -22,20 +26,22 @@ export function ProjectCard({ project }: { project: Project }) {
           {project.featured ? (
             <span
               title="Featured"
-              className="inline-flex items-center rounded-full bg-accent-2/10 p-1 text-accent-2"
+              className="inline-flex items-center rounded-full bg-line/10 p-1 text-line"
             >
               <Sparkles aria-hidden="true" className="h-3.5 w-3.5" />
               <span className="sr-only">Featured</span>
             </span>
           ) : null}
-          <Badge>{project.category}</Badge>
+          <span className="rounded-md bg-line px-2.5 py-1 font-display text-sm font-semibold text-on-line">
+            {project.category}
+          </span>
         </div>
       </div>
 
       <p className="line-clamp-3 text-sm text-muted">{project.blurb}</p>
 
       {project.impact ? (
-        <p className="text-sm font-medium text-accent-2">{project.impact}</p>
+        <p className="text-sm font-medium text-line">{project.impact}</p>
       ) : null}
 
       <div className="flex flex-wrap gap-2">

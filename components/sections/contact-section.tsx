@@ -1,34 +1,57 @@
 import { contact } from "@/content/contact";
+import { devopsHub } from "@/content/devops-hub";
 import { siteConfig } from "@/lib/site-config";
 
-const CONTACT_LINKS = [
-  { href: `mailto:${siteConfig.email}`, label: siteConfig.email, external: false },
-  { href: siteConfig.socials.linkedin, label: "LinkedIn", external: true },
-  { href: siteConfig.socials.x, label: "X", external: true },
-  { href: siteConfig.socials.github, label: "GitHub", external: true },
+const PROFILE_LINKS = [
+  { href: siteConfig.socials.linkedin, label: "LinkedIn" },
+  { href: siteConfig.socials.x, label: "X" },
+  { href: siteConfig.socials.github, label: "GitHub" },
 ];
 
 export function ContactSection() {
   return (
-    <section id="contact" aria-labelledby="contact-heading" className="mx-auto max-w-5xl px-6 pt-4 pb-4">
-      <h2 id="contact-heading" className="text-2xl font-semibold text-foreground">
-        {contact.heading}
-      </h2>
-      <p className="mt-4 max-w-2xl text-muted">{contact.blurb}</p>
-      <ul className="mt-6 flex flex-wrap gap-3">
-        {CONTACT_LINKS.map((link) => (
-          <li key={link.href}>
+    <section id="contact" aria-labelledby="contact-heading" data-line="cloud" className="bg-fill text-white">
+      <div className="mx-auto max-w-6xl px-6 py-14 sm:py-20">
+        <h2 id="contact-heading" className="text-3xl font-bold sm:text-4xl">
+          {contact.heading}
+        </h2>
+        <p className="mt-4 max-w-2xl text-lg leading-relaxed">{contact.blurb}</p>
+        <ul className="mt-8 flex flex-wrap gap-3">
+          <li>
             <a
-              href={link.href}
-              {...(link.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-              className="inline-flex items-center rounded-md border border-border px-4 py-2 text-sm font-medium text-foreground transition-all duration-200 hover:-translate-y-0.5 hover:bg-surface hover:shadow-md"
+              href={`mailto:${siteConfig.email}`}
+              className="inline-flex min-h-11 items-center rounded-md bg-white px-5 text-sm font-semibold text-[#1d4ed8] transition-colors hover:bg-white/90 focus-visible:outline-white"
             >
-              {link.label}
-              {link.external ? <span className="sr-only"> (opens in new tab)</span> : null}
+              {siteConfig.email}
             </a>
           </li>
-        ))}
-      </ul>
+          {PROFILE_LINKS.map((link) => (
+            <li key={link.href}>
+              <a
+                href={link.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-11 items-center rounded-md border border-white/60 px-5 text-sm font-semibold transition-colors hover:border-white hover:bg-white/10 focus-visible:outline-white"
+              >
+                {link.label}
+                <span className="sr-only"> (opens in new tab)</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-10">
+          {devopsHub.description}{" "}
+          <a
+            href={devopsHub.links.home}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold underline underline-offset-4 focus-visible:outline-white"
+          >
+            {devopsHub.title}
+            <span className="sr-only"> (opens in new tab)</span>
+          </a>
+        </p>
+      </div>
     </section>
   );
 }

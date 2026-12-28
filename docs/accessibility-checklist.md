@@ -9,7 +9,7 @@ change to layout, theme, or the project grid.
 1. `Tab` from a blank address bar. First stop should be the skip-link
    ("Skip to main content"), hidden until focused.
 2. `Enter` on the skip-link jumps to `#main`, past the header nav.
-3. Continue `Tab`ing: nav links (Projects, Stack, About, DevOps Hub) → theme toggle →
+3. Continue `Tab`ing: nav links (About, Experience, Stack, Projects, Contact) → theme toggle →
    search input → each category filter button → each language filter
    button → each topic tag button → each project card's title link (in visual/DOM order, top-left
    to bottom-right) → footer social links.
@@ -47,3 +47,10 @@ dark-theme accent color (2.5:1) — don't revert that to `text-white`.
 `document.querySelectorAll('h1,h2,h3,h4,h5,h6')` in the browser console,
 or `grep -o '<h[1-6][^>]*>' out/index.html` on a fresh build — exactly one
 `h1`, every section `h2`, no jump from `h2` straight to `h4`+.
+
+## Line colors
+
+Each discipline has one color, set in `app/globals.css` under `[data-line]`
+and assigned in `content/`. In the light theme the orange and green ones only
+just pass 4.5:1 on their own tint, so keep tints behind colored text at 7%
+or less, and check with axe after changing a color.

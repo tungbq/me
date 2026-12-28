@@ -4,7 +4,7 @@ export const siteConfig = {
   // Third-person, keyword-bearing -- this one feeds <meta description>, OG,
   // and JSON-LD, where search engines read it. The hero uses `tagline`.
   description:
-    "Portfolio of tungbq, a senior DevOps and cloud engineer in Ho Chi Minh City working with Azure, AWS, Terraform and CI/CD.",
+    "Portfolio of tungbq, a senior DevOps and cloud engineer in Ho Chi Minh City working with Azure, AWS, on-premises platforms, Terraform, CI/CD and AI automation.",
   // First-person, human-facing -- what a visitor reads at the top of the page.
   tagline:
     "I build infrastructure that's reproducible, observable, and safe to change — then write down how it works, so the next person doesn't have to reverse-engineer it.",
@@ -23,6 +23,7 @@ export const siteConfig = {
     "Azure",
     "Infrastructure as Code",
     "CI/CD",
+    "AI automation",
     "Portfolio",
   ],
   socials: {

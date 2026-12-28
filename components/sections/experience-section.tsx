@@ -1,4 +1,4 @@
-import { Activity, Boxes, CloudUpload, GitMerge, ShieldCheck, Workflow } from "lucide-react";
+import { Activity, Bot, Boxes, CloudUpload, GitMerge, Server, ShieldCheck, Workflow } from "lucide-react";
 import { CareerTimeline } from "@/components/sections/career-timeline";
 import { Section } from "@/components/ui/section";
 import { experience } from "@/content/experience";
@@ -10,16 +10,18 @@ const ICONS = {
   migration: GitMerge,
   observability: Activity,
   security: ShieldCheck,
+  servers: Server,
+  ai: Bot,
 };
 
 export function ExperienceSection() {
   return (
     <Section id="experience" headingId="experience-heading" heading={experience.heading} intro={experience.intro} tinted>
-      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {experience.highlights.map((item) => {
           const Icon = ICONS[item.icon];
           return (
-            <li key={item.title} data-line={item.line} className="rounded-lg bg-background p-5 sm:p-6">
+            <li key={item.title} data-line={item.line} className="rounded-lg bg-background p-5">
               <div className="flex items-center gap-3">
                 <span className="flex size-10 shrink-0 items-center justify-center rounded-md bg-line text-on-line">
                   <Icon aria-hidden="true" className="size-5" />

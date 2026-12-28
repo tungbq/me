@@ -10,7 +10,8 @@ export type Line =
   | "observability"
   | "security"
   | "scripting"
-  | "platforms";
+  | "platforms"
+  | "ai";
 
 export const categoryLine: Record<ProjectCategory, Line> = {
   Basics: "cloud",
@@ -21,12 +22,17 @@ export const categoryLine: Record<ProjectCategory, Line> = {
   Tools: "security",
 };
 
-// The lines and stations of the map at the top of the page
+// The lines and stations of the map at the top of the page. Every station is also
+// in content/tech-stack.ts. The fourth name on a line has to be short, because the
+// line above it bends down next to it.
 export const deliveryMap: { line: Line; label: string; stations: string[] }[] = [
-  { line: "cloud", label: "Cloud", stations: ["Azure", "AWS"] },
-  { line: "iac", label: "Infrastructure", stations: ["Terraform", "Ansible"] },
-  { line: "cicd", label: "CI/CD", stations: ["Jenkins", "GitHub Actions", "Azure DevOps"] },
-  { line: "containers", label: "Containers", stations: ["Docker", "Kubernetes", "Helm"] },
-  { line: "observability", label: "Observability", stations: ["Dynatrace", "ELK"] },
-  { line: "security", label: "Security", stations: ["Snyk", "SonarQube"] },
+  { line: "cloud", label: "Cloud", stations: ["Azure", "AKS", "AWS"] },
+  { line: "platforms", label: "On-premises", stations: ["RHEL", "Windows Server", "IIS", "Tomcat"] },
+  { line: "iac", label: "Infrastructure", stations: ["Terraform", "Ansible", "ARM templates"] },
+  { line: "cicd", label: "CI/CD", stations: ["Azure DevOps", "Jenkins", "GitHub Actions", "Gerrit"] },
+  { line: "ai", label: "AI & Automation", stations: ["Azure AI", "n8n", "Hermes Agent", "Claude Code"] },
+  { line: "containers", label: "Containers", stations: ["Docker", "Kubernetes", "Helm", "Podman"] },
+  { line: "observability", label: "Observability", stations: ["Dynatrace", "ELK", "k6"] },
+  { line: "security", label: "Security", stations: ["Snyk", "SonarQube", "Coverity", "Black Duck"] },
+  { line: "scripting", label: "Scripting", stations: ["Python", "Bash", "PowerShell", "Groovy"] },
 ];

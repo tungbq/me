@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27",
+  "generatedAt": "2026-12-28",
   "profile": {
     "login": "tungbq",
     "name": "Tung Leo",
@@ -146,6 +146,25 @@
       "archived": false,
       "contributors": 4
     },
+    "claudebox": {
+      "name": "claudebox",
+      "description": "Linux based development box with Claude",
+      "stars": 1,
+      "forks": 0,
+      "language": "Shell",
+      "topics": [
+        "ai-agent",
+        "claude-code",
+        "cli",
+        "devcontainer",
+        "docker",
+        "ubuntu"
+      ],
+      "htmlUrl": "https://github.com/tungbq/claudebox",
+      "pushedAt": "2026-12-25T15:37:46Z",
+      "archived": false,
+      "contributors": 2
+    },
     "cmd": {
       "name": "cmd",
       "description": "A bookmark of essential commands for a software engineer's daily tasks :bookmark:",
@@ -195,7 +214,7 @@
         "terraform"
       ],
       "htmlUrl": "https://github.com/tungbq/devops-basics",
-      "pushedAt": "2026-12-26T10:30:09Z",
+      "pushedAt": "2026-12-28T05:28:15Z",
       "archived": false,
       "contributors": 42
     },

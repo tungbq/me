@@ -13,11 +13,11 @@ function countProjects(tagMatch: string[]): number {
 export function TechStackSection() {
   return (
     <Section id="stack" headingId="stack-heading" heading={sections.stack.heading} intro={sections.stack.intro}>
-      <div className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4">
+      <div className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
         {techStack.map((group) => (
           <div key={group.label} data-line={group.line} className="overflow-hidden rounded-lg bg-line/7">
             <h3 className="bg-line px-4 py-2 text-lg font-semibold text-on-line">{group.label}</h3>
-            {/* Side by side on phones, so eight groups do not fill three screens */}
+            {/* Side by side on phones, so nine groups do not fill three screens */}
             <ul className="flex flex-wrap gap-x-5 px-4 py-2.5 sm:block sm:py-3">
               {group.items.map((item) => {
                 const count = countProjects(item.tagMatch);

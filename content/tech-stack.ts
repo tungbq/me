@@ -85,13 +85,24 @@ export const techStack: TechStackGroup[] = [
     ],
   },
   {
-    label: "Platforms & Servers",
+    label: "On-premises & Servers",
     line: "platforms",
     items: [
       { name: "Linux (RHEL)", tagMatch: [] },
       { name: "Windows Server & IIS", tagMatch: [] },
       { name: "Tomcat", tagMatch: [] },
       { name: "Apache httpd", tagMatch: [] },
+    ],
+  },
+  {
+    label: "AI & Automation",
+    line: "ai",
+    items: [
+      { name: "Azure AI", tagMatch: [] },
+      { name: "n8n", tagMatch: [] },
+      { name: "Hermes Agent", tagMatch: [] },
+      { name: "Claude Code", tagMatch: ["claude-code"] },
+      { name: "Custom agent workflows", tagMatch: [] },
     ],
   },
 ];

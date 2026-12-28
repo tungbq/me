@@ -48,6 +48,20 @@ export const experience = {
       description:
         "Added code analysis and dependency scanning to pipelines with Snyk, SonarQube, Coverity and Black Duck.",
     },
+    {
+      title: "On-premises platforms",
+      line: "platforms",
+      icon: "servers",
+      description:
+        "Infrastructure and release pipelines for .NET, Java and desktop applications on company servers: Windows Server with IIS, and Linux with Tomcat and Apache.",
+    },
+    {
+      title: "AI and automation",
+      line: "ai",
+      icon: "ai",
+      description:
+        "Work with AI agents that follow my own rules and workflows, run them in isolated containers, and automate tasks with n8n, a self-hosted Hermes agent and AI services on Azure.",
+    },
   ],
   timelineHeading: "Career",
   timeline: [

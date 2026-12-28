@@ -38,13 +38,24 @@ export const projects: CuratedProject[] = [
     tags: ["docker", "ansible", "terraform", "kubernetes", "aws", "azure"],
   },
   {
+    repo: "claudebox",
+    title: "Claudebox",
+    blurb:
+      "A small container image for running an AI coding agent away from the host: non-root, disposable, with the login kept in one volume and pinned tool versions.",
+    category: "Toolkit",
+    impact: "Built, tested and scanned for vulnerabilities in CI",
+    featured: false,
+    order: 4,
+    tags: ["ai", "claude-code", "docker", "container"],
+  },
+  {
     repo: "devops-project",
     title: "DevOps Project Collection",
     blurb:
       "A set of self-contained DevOps projects covering AWS, Azure, containers, and CI/CD, built to practice putting individual tools together into something that resembles real infrastructure.",
     category: "Labs",
     featured: false,
-    order: 4,
+    order: 5,
     tags: ["aws", "azure", "cicd", "terraform", "docker"],
   },
   {
@@ -54,7 +65,7 @@ export const projects: CuratedProject[] = [
       "Hands-on exercises for building DevOps muscle memory -- short, focused tasks rather than long-form tutorials.",
     category: "Practice",
     featured: false,
-    order: 5,
+    order: 6,
     tags: ["cicd", "learning"],
   },
   {
@@ -64,7 +75,7 @@ export const projects: CuratedProject[] = [
       "Terraform code for common AWS lab scenarios, written to be read and modified rather than run as a black box.",
     category: "Labs",
     featured: false,
-    order: 6,
+    order: 7,
     tags: ["aws", "terraform", "iac"],
   },
   {
@@ -74,7 +85,7 @@ export const projects: CuratedProject[] = [
       "Kubernetes deployment samples and practices collected from real troubleshooting sessions, kept runnable rather than purely illustrative.",
     category: "Hubs",
     featured: false,
-    order: 7,
+    order: 8,
     tags: ["kubernetes", "deployment"],
   },
   {
@@ -84,7 +95,7 @@ export const projects: CuratedProject[] = [
       "A small tool that generates an overview of a GitHub account's repository landscape -- the seed idea behind this portfolio's own project grid.",
     category: "Tools",
     featured: false,
-    order: 8,
+    order: 9,
     tags: ["github", "github-actions", "automation"],
   },
   {
@@ -94,7 +105,7 @@ export const projects: CuratedProject[] = [
       "A running bookmark of shell commands reached for often enough to be worth not re-Googling every time.",
     category: "Tools",
     featured: false,
-    order: 9,
+    order: 10,
     tags: ["cli", "cheatsheet"],
   },
   {
@@ -104,7 +115,7 @@ export const projects: CuratedProject[] = [
       "A curated list of GitHub Actions workflows worth stealing, organized by what they automate rather than by popularity.",
     category: "Tools",
     featured: false,
-    order: 10,
+    order: 11,
     tags: ["github-actions", "cicd", "automation"],
   },
   {
@@ -114,7 +125,7 @@ export const projects: CuratedProject[] = [
       "Filters for finding approachable open-source issues to contribute to, built after one too many dead-end searches through mislabeled backlogs.",
     category: "Tools",
     featured: false,
-    order: 11,
+    order: 12,
     tags: ["open-source", "github"],
   },
   {
@@ -124,7 +135,7 @@ export const projects: CuratedProject[] = [
       "A running list of tools worth keeping around, added whenever something earns a permanent spot in the toolbox.",
     category: "Tools",
     featured: false,
-    order: 12,
+    order: 13,
     tags: ["tooling"],
   },
   {
@@ -134,7 +145,7 @@ export const projects: CuratedProject[] = [
       "A small collection of Dockerfiles for common DevOps tools, written to be copied into other projects rather than used as-is.",
     category: "Toolkit",
     featured: false,
-    order: 13,
+    order: 14,
     tags: ["docker", "dockerfile"],
   },
   {
@@ -144,7 +155,7 @@ export const projects: CuratedProject[] = [
       "A Terraform project laid out around module structure and state management conventions worth reusing on new infrastructure.",
     category: "Labs",
     featured: false,
-    order: 14,
+    order: 15,
     tags: ["terraform", "iac"],
   },
   {
@@ -154,7 +165,7 @@ export const projects: CuratedProject[] = [
       "Working examples of Azure DevOps pipelines, kept around as a reference for YAML syntax that's easy to forget between projects.",
     category: "Labs",
     featured: false,
-    order: 15,
+    order: 16,
     tags: ["azure", "cicd", "azure-pipelines"],
   },
   {
@@ -164,7 +175,7 @@ export const projects: CuratedProject[] = [
       "A containerized local development environment supporting multiple languages (Python, Go, JavaScript), so switching project stacks doesn't mean reinstalling toolchains on the host machine.",
     category: "Toolkit",
     featured: false,
-    order: 16,
+    order: 17,
     tags: ["docker", "container", "development", "tooling"],
   },
   {
@@ -174,7 +185,7 @@ export const projects: CuratedProject[] = [
       "Demo Terraform code for an AWS CodePipeline setup, kept as a reference for wiring pipeline stages without re-deriving the Terraform resource graph each time.",
     category: "Labs",
     featured: false,
-    order: 17,
+    order: 18,
     tags: ["aws", "terraform", "cicd", "codepipeline"],
   },
   {
@@ -184,7 +195,7 @@ export const projects: CuratedProject[] = [
       "Solutions to structured LeetCode programs -- LeetCode 75, Top Interview Questions, and a handful of 14-day challenges -- kept in one repo with CODEOWNERS and scripts rather than scattered across one-off gists.",
     category: "Practice",
     featured: false,
-    order: 18,
+    order: 19,
     tags: ["leetcode", "algorithms", "python"],
   },
 ];

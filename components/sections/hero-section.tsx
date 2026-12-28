@@ -11,7 +11,7 @@ const PROFILE_LINKS = [
 
 export function HeroSection({ stats }: { stats: ProfileStats }) {
   return (
-    <section className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-12 sm:py-16 lg:grid-cols-[5fr_6fr] lg:gap-14">
+    <section className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-12 sm:py-16 lg:grid-cols-[2fr_3fr] lg:gap-12">
       <div>
         <div className="flex items-center gap-5">
           <Image
